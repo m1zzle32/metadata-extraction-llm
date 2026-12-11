@@ -1,0 +1,8 @@
+**Метаданные из текста научной статьи:**
+
+* **Авторы:** Jianhao Yan, Futing Wang, Yafu Li, Yue Zhang.
+* **Название:** Potential and Challenges of Model Editing for Social Debiasing.
+* **Комментарии:** Work in progress.
+* **Тематика:** Computation and Language (cs.CL); Artificial Intelligence (cs.AI).
+* **Места работы авторов:** Zhejiang University, School of Engineering, Westlake University, Institute of Advanced Technology, Westlake Institute for Advanced Study.
+* **Электронная почта автора:** elliottyan37@gmail.com.

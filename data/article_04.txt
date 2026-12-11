@@ -1,0 +1,141 @@
+Machine Learning for Combinatorial Optimization:
+a Methodological Tour d’Horizon∗
+Yoshua Bengio2,3, Andrea Lodi1,3, and Antoine Prouvost1,3
+yoshua.bengio@mila.quebec
+{andrea.lodi, antoine.prouvost}@polymtl.ca
+1Canada Excellence Research Chair in Data Science for Decision
+Making, Ecole Polytechnique de Montr´eal ´
+2Department of Computer Science and Operations Research,
+Universit´e de Montr´eal
+3Mila, Quebec Artificial Intelligence Institute
+Abstract
+This paper surveys the recent attempts, both from the machine
+learning and operations research communities, at leveraging machine
+learning to solve combinatorial optimization problems. Given the hard
+nature of these problems, state-of-the-art algorithms rely on handcrafted heuristics for making decisions that are otherwise too expensive
+to compute or mathematically not well defined. Thus, machine learning looks like a natural candidate to make such decisions in a more
+principled and optimized way. We advocate for pushing further the
+integration of machine learning and combinatorial optimization and
+detail a methodology to do so. A main point of the paper is seeing
+generic optimization problems as data points and inquiring what is
+the relevant distribution of problems to use for learning on a given
+task.
+1 Introduction
+Operations research, also referred to as prescriptive analytics, started in the
+second world war as an initiative to use mathematics and computer science to assist military planners in their decisions (Fortun and Schweber, 1993).
+Nowadays, it is widely used in the industry, including but not limited to
+transportation, supply chain, energy, finance, and scheduling. In this paper, we focus on discrete optimization problems formulated as integer constrained optimization, i.e., with integral or binary variables (called decision
+variables). While not all such problems are hard to solve (e.g., shortest
+path problems), we concentrate on combinatorial optimization (CO) problems (NP-hard). This is bad news, in the sense that, for those problems, it is
+considered unlikely that an algorithm whose running time is polynomial in
+the size of the input exists. However, in practice, CO algorithms can solve
+instances with up to millions of decision variables and constraints.
+How is it possible to solve NP-hard problems in practical time? Let us
+look at the example of the traveling salesman problem (TSP), a NP-hard
+problem defined on a graph where we are searching for a cycle of minimum
+length visiting once and only once every node. A particular case is that of
+the Euclidian TSP. In this version, each node is assigned coordinates in a
+plane,1 and the cost on an edge connecting two nodes is the Euclidian distance between them. While theoretically as hard as the general TSP, good
+approximate solution can be found more efficiently in the Euclidian case
+by leveraging the structure of the graph (Larson and Odoni, 1981, Chapter
+6.4.7). Likewise, diverse types of problems are solved by leveraging their
+special structure. Other algorithms, designed to be general, are found in
+hindsight to be empirically more efficient on particular problems types. The
+scientific literature covers the rich set of techniques researchers have developed to tackle different CO problems. An expert will know how to further
+refine algorithm parameters to different behaviors of the optimization process, thus extending this knowledge with unwritten intuition. These techniques, and the parameters controlling them, have been collectively learned
+by the community to perform on the inaccessible distribution of problem instances deemed valuable. The focus of this paper is on CO algorithms that
+automatically perform learning on a chosen implicit distribution of problems. Incorporating machine learning (ML) components in the algorithm
+can achieve this.
+Conversely, ML focuses on performing a task given some (finite and usually noisy) data. It is well suited for natural signals for which no clear
+mathematical formulation emerges because the true data distribution is not
+known analytically, such as when processing images, text, voice or molecules,
+or with recommender systems, social networks or financial predictions. Most of the times, the learning problem has a statistical formulation that is solved
+through mathematical optimization. Recently, dramatic progress has been
+achieved with deep learning, an ML sub-field building large parametric approximators by composing simpler functions. Deep learning excels when
+applied in high dimensional spaces with a large number of data points.
+1.1 Motivation
+From the CO point of view, machine learning can help improve an algorithm
+on a distribution of problem instances in two ways. On the one side, the
+researcher assumes expert knowledge2 about the optimization algorithm,
+but wants to replace some heavy computations by a fast approximation.
+Learning can be used to build such approximations in a generic way, i.e.,
+without the need to derive new explicit algorithms. On the other side, expert knowledge may not be sufficient and some algorithmic decisions may be
+unsatisfactory. The goal is therefore to explore the space of these decisions,
+and learn out of this experience the best performing behavior (policy), hopefully improving on the state of the art. Even though ML is approximate, we
+will demonstrate through the examples surveyed in this paper that this does
+not systematically mean that incorporating learning will compromise overall theoretical guarantees. From the point of view of using ML to tackle a
+combinatorial problem, CO can decompose the problem into smaller, hopefully simpler, learning tasks. The CO structure therefore acts as a relevant
+prior for the model. It is also an opportunity to leverage the CO literature,
+notably in terms of theoretical guarantees (e.g., feasibility and optimality).
+1.2 Setting
+Imagine a delivery company in Montreal that needs to solve TSPs. Every
+day, the customers may vary, but usually, many are downtown and few on
+top of the Mont Royal mountain. Furthermore, Montreal streets are laid on
+a grid, making the distances close to the ℓ1 distance. How close? Not as
+much as Phoenix, but certainly more than Paris. The company does not care
+about solving all possible TSPs, but only theirs. Explicitly defining what
+makes a TSP a likely one for the company is tedious, does not scale, and it
+is not clear how it can be leveraged when explicitly writing an optimization
+algorithm. We would like to automatically specialize TSP algorithms for this company.
+The true probability distribution of likely TSPs in the Montreal scenario
+is defining the instances on which we would like our algorithm to perform
+well. This is unknown, and cannot even be mathematically characterized
+in an explicit way. Because we do not know what is in this distribution,
+we can only learn an algorithm that performs well on a finite set of TSPs
+sampled from this distribution (for instance, a set of historical instances
+collected by the company), thus implicitly incorporating the desired information about the distribution of instances. As a comparison, in traditional
+ML tasks, the true distribution could be that of all possible images of cats,
+while the training distribution is a finite set of such images. The challenge
+in learning is that an algorithm that performs well on problem instances
+used for learning may not work properly on other instances from the true
+probability distribution. For the company, this would mean the algorithm
+only does well on past problems, but not on the future ones. To control this,
+we monitor the performance of the learned algorithm over another independent set of unseen problem instances. Keeping the performances similar
+between the instances used for learning and the unseen ones is known in ML
+as generalizing. Current ML algorithms can generalize to examples from
+the same distribution, but tend to have more difficulty generalizing out-ofdistribution (although this is a topic of intense research in ML), and so we
+may expect CO algorithms that leverage ML models to fail when evaluated
+on unseen problem instances that are too far from what has been used for
+training the ML predictor. As previously motivated, it is also worth noting
+that traditional CO algorithms might not even work consistently across all
+possible instances of a problem family, but rather tend to be more adapted
+to particular structures of problems, e.g., Euclidean TSPs.
+Finally, the implicit knowledge extracted by ML algorithms is complementary to the hard-won explicit expertise extracted through CO research.
+Rather, it aims to augment and automate the unwritten expert intuition
+(or lack of) on various existing algorithms. Given that these problems are
+highly structured, we believe it is relevant to augment solving algorithms
+with machine learning – and especially deep learning to address the high
+dimensionality of such problems.
+In the following, we survey the attempts in the literature to achieve such
+automation and augmentation, and we present a methodological overview
+of those approaches. In light of the current state of the field, the literature
+we survey is exploratory, i.e., we aim at highlighting promising research
+directions in the use of ML within CO, instead of reporting on already
+mature algorithms.
+1.3 Outline
+We have introduced the context and motivations for building combinatorial
+optimization algorithms together with machine learning. The remainder of
+this paper is organized as follows. Section 2 provides minimal prerequisites in
+combinatorial optimization, machine learning, deep learning, and reinforcement learning necessary to fully grasp the content of the paper. Section 3
+surveys the recent literature and derives two distinctive, orthogonal, views:
+Section 3.1 shows how machine learning policies can either be learned by
+imitating an expert or discovered through experience, while Section 3.2 discusses the interplay between the ML and CO components. Section 5 pushes
+further the reflection on the use of ML for combinatorial optimization and
+brings to the fore some methodological points. In Section 6, we detail critical practical challenges of the field.
+Conclusions
+We have surveyed and highlighted how machine learning can be used to
+build combinatorial optimization algorithms that are partially learned. We
+have suggested that imitation learning alone can be valuable if the policy
+learned is significantly faster to compute than the original one provided
+by an expert, in this case a combinatorial optimization algorithm. On the
+contrary, models trained with a reward signal have the potential to outperform current policies, given enough training and a supervised initialization.
+Training a policy that generalizes to unseen problems is a challenge, this is
+why we believe learning should occur on a distribution small enough that
+the policy could fully exploit the structure of the problem and give better
+results. We believe end-to-end machine learning approaches to combinatorial optimization can be improved by using machine learning in combination
+with current combinatorial optimization algorithms to benefit from the theoretical guarantees and state-of-the-art algorithms already available.
+Other than performance incentives, there is also interest in using machine learning as a modelling tool for discrete optimization, as done by
+Lombardi and Milano (2018), or to extract intuition and knowledge about
+algorithms as mentioned in Bonami et al. (2018); Khalil et al. (2017a).
+Although most of the approaches we discussed in this paper are still at
+an exploratory level of deployment, at least in terms of their use in generalpurpose (commercial) solvers, we strongly believe that this is just the beginning of a new era for combinatorial optimization algorithms.

@@ -1,0 +1,24 @@
+{
+  "title": "Machine Learning for Combinatorial Optimization: a Methodological Tour d’Horizon",
+  "authors": [
+    "Yoshua Bengio",
+    "Andrea Lodi",
+    "Antoine Prouvost"
+  ],
+  "affiliations": [
+    "Canada Excellence Research Chair in Data Science for Decision Making, Ecole Polytechnique de Montréal",
+    "Department of Computer Science and Operations Research, Université de Montréal",
+    "Mila, Quebec Artificial Intelligence Institute"
+  ],
+  "abstract": "This paper surveys the recent attempts, both from the machine learning and operations research communities, at leveraging machine learning to solve combinatorial optimization problems. Given the hard nature of these problems, state-of-the-art algorithms rely on handcrafted heuristics for making decisions that are otherwise too expensive to compute or mathematically not well defined. Thus, machine learning looks like a natural candidate to make such decisions in a more principled and optimized way.",
+  "keywords": [
+    "machine learning",
+    "combinatorial optimization",
+    "operations research",
+    "deep learning",
+    "reinforcement learning"
+  ],
+  "year": null,
+  "venue": null,
+  "doi": null
+}

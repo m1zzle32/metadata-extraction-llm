@@ -1,0 +1,115 @@
+Impact of QCD sum rules coupling constants on neutron stars structure
+F. Moradi Jangala
+,
+∗ H. R. Moshfegha,b
+,
+† and K. Azizia,c ‡
+aDepartment of Physics, University of Tehran, North Karegar Avenue, Tehran 14395-547, Iran
+b Centro Brasileiro de Pesquisas Fısicas, Rua Dr. Xavier Sigaud,
+150, URCA, Rio de Janeiro CEP 22290-180, RJ, Brazil
+cDepartment of Physics, Do˘gu¸s University, Dudullu-Umraniye, 34775 Istanbul, T¨urkiye ¨
+(Dated: January 3, 2025)
+We present a detailed investigation on the structure of neutron stars, incorporating the presence
+of hyperons within a relativistic model under the mean-field approximation. Employing coupling
+constants derived from QCD sum rules, we explore the particle fraction in beta equilibrium and
+establish the mass-radius relationship for neutron stars with hyperonic matter. Additionally, we
+compute the stellar Love number (K2) and the tidal deformability parameter (Λ), providing valuable
+insights into the dynamical properties of these celestial objects. Through comparison with theoretical
+predictions and observational data, our results exhibit good agreement, affirming the validity of our
+approach. These findings contribute significantly to refining the understanding of neutron star
+physics, particularly in environments containing hyperons, and offer essential constraints on the
+equation of state governing such extreme astrophysical conditions.
+I. INTRODUCTION
+The study of matter under extreme conditions, characterized by high densities and temperatures, has been a major
+focus in theoretical physics in recent decades. Models and concepts emerging from the study of nuclear matter have
+significantly contributed to unraveling some mysteries about the strong and weak interaction of matter. Compact
+stars serve as natural laboratories for investigating such exotic matter, allowing for the examination of processes
+involving all four known fundamental forces of nature. Existence of Neutron Stars (NSs) was proposed by Baade
+and Zwicky in 1934 [1], sparking subsequent development of various models to describe their physics and properties
+[2–6]. Theoretical studies are currently being performed more than ever to elucidate neutron star physics through
+the equation of state (EoS) for dense matter. Despite the numerous assumptions and considerable efforts made to
+calculate the mass limits and explore the internal composition of neutron stars, several unresolved issues persist,
+partly due to the likely complex structures of neutron stars. The masses and radii of neutron stars are particular
+interest in observational experiments. The neutron star population’s members with the largest masses and their radii
+are particularly important for testing neutron star EoSs [7]. Due to precise observations of neutron stars, such as the
+Shapiro delay measurement of a binary millisecond PSR J1614-2230 [8], the radius measurement of PSR J0740+6620
+[9] from the Neutron Star Interior Composition Explorer (NICER) and X-ray Multi-Mirror (XMMNewton) data, the
+discovery of PSR J0952-0607 [10] by the Low-Frequency Array (LOFAR) radio telescope, and observational data of
+PSR J0537-6910 [11, 12] with NICER timing, we have gained valuable insights into the properties of these celestial
+objects. Additionally, the direct detection of gravitational wave (GW) signals from a binary neutron star merger such
+as GW170817 [13], and GW190425 [14], observed by Advanced LIGO and Virgo detectors, have imposed a strong constraint on the mass-radius relation of neutron stars. Especially, the tidal deformability of a neutron star [15, 16]
+plays an important role in constructing the EoS for neutron star matter. Assuming both NSs in the merger possess
+have the same EoS, this has led to stringent constraints on the tidal deformability, represented by Λ1.4 = 190+390
+−120 and
+on the radius of a 1.4 solar mass neutron star, bounded by 11.82 < R1.4 < 13.72 Km NS for GW170817 event [17–19].
+Collectively, these groundbreaking detections have provided a substantial corpus of reliable observational data crucial
+for the investigation of the structure and internal composition of neutron stars [20–23]. However, a pressing question
+continues to challenge researchers: the uncertainty regarding whether neutron stars contain additional degrees of
+freedom, such as hyperons, alongside nucleons. Moreover, the necessary interactions for the emergence of these
+new degrees of freedom in the context of massive neutron stars remain elusive [24]. Consequently, the true internal
+composition of neutron stars remains an open and compelling question, driving ongoing research efforts in the field.
+Hyperons may appear in the inner core of neutron stars where densities are around 2 - 3 times the nuclear saturation
+density, ρ0 [25–28]. This leads to a softening of the equation of state (EoS) and consequently, the maximum mass of
+the neutron star could be lower than what current observations suggest, which is about 2 M⊙ [8, 29, 30]. The potential
+presence of hyperons in the interior of neutron stars poses a significant challenge for our current understanding because
+it contradicts our observations of high-mass neutron stars. This challenge, often termed the ”hyperon puzzle” in the
+literature, is currently a hot topic of research in nuclear astrophysics.
+In this research, we will utilize by using the σ-ω-ρ model [2, 31–33] to describe the EOS of the neutron star matter.
+The main goal is to explore the impact of coupling constants obtained from the QCD sum rules method on the
+equation of state of static and non-rotating NSs composed of baryons and leptons. Our aim is to identify a relativistic
+mean-field model that incorporates various baryon-meson coupling constants to accurately describe nuclear matter
+and address the hyperon puzzle challenge. The manuscript is organized as follows: In Section II, we introduce our
+theoretical model and provide a brief overview of QCD sum rules. Section III is dedicated to presenting our results and
+discussions. Within this section and its subsections, we will compare the predictions from our proposed models with
+observational data of neutron stars to identify the most suitable set of coupling constants. This comparative analysis
+will enable us to refine our understanding of the equation of state and gain insights into the internal composition of
+neutron stars. Finally, we conclude with remarks in Section IV.
+To explore the structure and composition of a neutron star, it’s essential to determine the number density of each
+potential particle within the star. Thus, we assess the number density of each particle relative to the baryonic number
+density, representing it as a fraction of particles. To obtain the particle fractions in the NS matter, we solve the
+sets of equations of chemical potentials (17), charge neutrality (18), baryon number density (19) and meson fields
+(6) − (8) at varying densities. The relative particle fractions as a function of the baryon number density of each
+coupling constant sets are presented in Fig. 1. This figure illustrates that when the electron chemical potential
+reaches a threshold equal to or surpassing the mass of muon, muon can emerge within the system. As depicted in
+the figure, the threshold for the onset of muon within the set of coupling constants derived from the QCDSR method
+(sets 2-4) is approximately around a baryon number density of 0.23 fm−3
+, exceeding what was obtained in [38] using
+a simple parameterization of coupling constants. At low densities, the system is chiefly composed of neutron matter,
+but at high densities, there is a significant contribution from other baryons. The emergence of hyperons in NS cores transpires as the nucleon chemical potentials surpass the mass differences between nucleons and hyperons, while the
+threshold for hyperon appearance is determined by their interactions. As the Hyperon fraction increase, the nucleon
+fractions decrease due to the baryon number density conservation (Eq. 19). The particle fractions become particularly
+intriguing with the presence of hyperons (Σ− and Λ) in the system. With the appearance of the Σ− hyperon, the
+density of negatively charged leptons begins to decrease rapidly. This occurs because the charge neutrality condition
+(Eq. 18) is now fulfilled primarily by the Σ− hyperon. Similarly, the emergence of the Λ hyperon will accelerate the
+disappearance of neutrons, as both are neutral particles. The Σ− fraction reaches a saturation approximately 0.1.
+However, in the case of set 1 in Fig. 1(a), this saturation occurs around 0.2. Meanwhile, the Λ particles, unaffected
+by isospin-dependent forces, continue to increase until they are eventually saturated by short-range repulsion forces.
+The onset of hyperons is met when the sum of the chemical potentials of neutrons and electrons is greater than or
+equal to the mass of Σ− (µn + µe ≥ mΣ− ), and when the chemical potential of neutrons is greater than or equal
+to the mass of Λ, respectively. With the exception of the configuration in set 4 (Fig. 1(d)), the muons are entirely
+annihilated, and the electron fraction drops below 1 %. In contrast, the electron fraction exceeds 10 % in nucleonic matter. It is widely acknowledged that hyperons start to emerge at a density of approximately 2-3 times the nuclear
+saturation density (ρ0) [25–28], with the threshold values being influenced by the nature of their interactions. The
+threshold values for the presence of muons and hyperons for each set of coupling constants studied in this research
+are provided in Table III. These values consistent with other studies’ reports, such as Refs. [25–28]. However, they
+exceed the usual reported values for set 4 of coupling constants. As seen in Table II, the coupling constants of set 4
+for ω and ρ meson exchanges are lower than those for the other sets. Consequently, set 4 exhibits weaker interactions
+for hyperons compared to the other sets. This could explain the onset of hyperons at higher baryon number densities
+in set 4. However, such high baryon densities only occur within a small radius around the center of a neutron star.
+Therefore, the amount of hyperons does not play a significant role in determining the overall structure of the NS.
+Results clearly demonstrate the impact of coupling constants on the system, because, according to Eqs. (4) to (8),
+the values of the coupling constants affect the values of the meson fields which is turn affect the chemical potential.
+This can lead to different EOS and physics for each system.
+This paper examines the impact of baryon-meson coupling constants on the structure of neutron stars, utilising
+the relativistic mean-field (RMF) theory as the theoretical framework. Our findings indicate that the energy density
+and pressure of neutron star matter increase with the QCDSR coupling constants, resulting in a stiffer equation of
+state and a higher mass comparable to the most massive neutron stars observed in recent years. The utilisation of
+QCDSR coupling constants modifies the equation of state, thus resolving the hyperon puzzle problem. This enables the
+observation of a mass exceeding 2 solar masses, even in the presence of hyperons within a neutron star. Furthermore,
+the numerical results of tidal deformability and Love number values are in accordance with observational data.
+Finally, it should be noted that the coupling constants employed in this study were derived in a vacuum, yet the
+results obtained were reasonably satisfactory. It is recommended that future research focus on the acquisition of these
+coupling constants within matter. It is hypothesized that this will result in slight improvements to the results obtained,
+although the observational data and the alignment of calculations with the QSDSR coupling constants suggest that
+even these coupling constants in matter, up to high densities, will not deviate significantly from the reported range.
+It is anticipated that these coupling constants will be capable of determining the lower limit in vacuum with greater
+certainty, and at high densities, they will reach the upper values of this range.

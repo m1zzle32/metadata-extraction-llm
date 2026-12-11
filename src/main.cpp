@@ -20,7 +20,7 @@ struct CardResult {
     int filled_optional = 0;
 };
 
-// --- PROMPTS (Оставляем на русском для нейросети) ---
+// --- PROMPTS  ---
 
 string build_naive_prompt(const string& text) {
     return "Выдели метаданные из текста научной статьи:\n" + text;
@@ -166,9 +166,6 @@ string call_yandex_gpt(const string& prompt, const string& api_key, const string
     }
 }
 
-// Не забудьте добавить эти библиотеки в самый верх файла, если их нет:
-// #include <random>
-// #include <chrono>
 
 string call_gigachat(const string& prompt, const string& auth_key) {
     CURL* curl = curl_easy_init();
@@ -287,10 +284,6 @@ string call_gigachat(const string& prompt, const string& auth_key) {
 // --- MAIN ---
 
 int main() {
-    // Теперь мы не используем русский язык в консоли, 
-    // поэтому setlocale и SetConsoleOutputCP нам не нужны. 
-    // Консоль будет чисто английской.
-
     string YANDEX_API_KEY = "YOUR_YANDEX_API_KEY";
     string YANDEX_FOLDER_ID = "YOUR_YANDEX_FOLDER_ID";
     string GIGACHAT_AUTH_KEY = "YOUR_GIGACHAT_AUTH_KEY";

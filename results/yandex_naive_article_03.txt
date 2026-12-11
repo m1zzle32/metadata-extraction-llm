@@ -1,13 +1,18 @@
 **Метаданные из текста научной статьи:**
 
-* **Авторы:** Guillaume Lample, Franc¸ois Charton.
-* **Название статьи:** Deep Learning for Symbolic Mathematics.
-* **Организация:** Facebook AI Research.
-* **Электронная почта авторов:** glample@fb.com, fcharton@fb.com.
-* **Аннотация:** в статье рассматривается применение нейронных сетей для решения сложных математических задач, таких как символьное интегрирование и решение дифференциальных уравнений.
-* **Ключевые слова:** нейронные сети, символьные вычисления, математические задачи, символьное интегрирование, дифференциальные уравнения.
-* **Введение:** в статье обсуждается применение нейронных сетей для решения математических задач и подчёркивается ограниченность их успеха в символьных вычислениях.
-* **Цель статьи:** показать, что нейронные сети могут быть эффективны в решении сложных математических задач, и предложить методы для генерации больших наборов данных для обучения моделей.
-* **Методы:** в статье предлагается синтаксис для представления математических задач и методы для генерации больших наборов данных, которые могут быть использованы для обучения моделей последовательности-к-последовательности (seq2seq).
-* **Результаты:** авторы достигают результатов, которые превосходят коммерческие системы компьютерной алгебры, такие как Matlab и Mathematica.
-* **Выводы:** результаты статьи показывают, что нейронные сети могут быть полезны для решения сложных математических задач и могут быть интегрированы в будущие математические фреймворки.
+- **Название статьи:** DEEP LEARNING FOR SYMBOLIC MATHEMATICS.
+- **Авторы:** Guillaume Lample, Franc¸ois Charton.
+- **Аффилиация авторов:** Facebook AI Research.
+- **Контактные данные авторов:**
+  - Guillaume Lample: glample@fb.com;
+  - Franc¸ois Charton: fcharton@fb.com.
+- **Аннотация (Abstract):** Neural networks have a reputation for being better at solving statistical or approximate problems than at performing calculations or working with symbolic data. In this paper, we show that they can be surprisingly good at more elaborated tasks in mathematics, such as symbolic integration and solving differential equations. We propose a syntax for representing mathematical problems, and methods for generating large datasets that can be used to train sequence-to-sequence models. We achieve results that outperform commercial Computer Algebra Systems such as Matlab or Mathematica.
+- **Ключевые темы и направления исследования:**
+  - глубокое обучение (deep learning);
+  - символьная математика (symbolic mathematics);
+  - нейронные сети (neural networks);
+  - символьное интегрирование (symbolic integration);
+  - дифференциальные уравнения (differential equations);
+  - модели «последовательность-в-последовательность» (sequence-to-sequence models, seq2seq);
+  - компьютерные алгебраические системы (Computer Algebra Systems);
+  - генерация наборов данных (datasets generation).

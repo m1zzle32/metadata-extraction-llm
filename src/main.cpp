@@ -125,7 +125,7 @@ string call_yandex_gpt(const string& prompt, const string& api_key, const string
     string url = "https://llm.api.cloud.yandex.net/foundationModels/v1/completion";
     
     json j;
-    j["modelUri"] = "gpt://" + folder_id + "/yandexgpt-lite/latest";
+    j["modelUri"] = "gpt://" + folder_id + "/yandexgpt-5.1";
     j["completionOptions"] = {{"stream", false}, {"temperature", 0.1}, {"maxTokens", 2000}};
     j["messages"] = json::array({
         {{"role", "user"}, {"text", prompt}}
@@ -285,7 +285,7 @@ string call_gigachat(const string& prompt, const string& auth_key) {
 
 int main() {
     string YANDEX_API_KEY = "YOUR_YANDEX_API_KEY";
-    string YANDEX_FOLDER_ID = "YOUR_YANDEX_FOLDER_ID";
+    string YANDEX_FOLDER_ID = "YOUR_FOLDER_ID";
     string GIGACHAT_AUTH_KEY = "YOUR_GIGACHAT_AUTH_KEY";
 
     string data_path = "../data/";

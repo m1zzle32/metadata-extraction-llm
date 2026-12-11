@@ -1,8 +1,8 @@
 {
   "title": "Deep Learning for Symbolic Mathematics",
   "authors": [
-    "Guillaume Lample∗",
-    "Franc¸ois Charton∗"
+    "Guillaume Lample",
+    "Franc¸ois Charton"
   ],
   "affiliations": [
     "Facebook AI Research",

@@ -1,10 +1,14 @@
 ```
 {
   "title": "Impact of QCD sum rules coupling constants on neutron stars structure",
-  "authors": ["F. Moradi Jangala", "H. R. Moshfegha", "K. Azizi"],
-  "affiliations": ["Department of Physics, University of Tehran, North Karegar Avenue, Tehran 14395-547, Iran", "Centro Brasileiro de Pesquisas Fısicas, Rua Dr. Xavier Sigaud, 150, URCA, Rio de Janeiro CEP 22290-180, RJ, Brazil", "Department of Physics, Do˘gu¸s University, Dudullu-Umraniye, 34775 Istanbul, T¨urkiye"],
-  "abstract": "We present a detailed investigation on the structure of neutron stars, incorporating the presence of hyperons within a relativistic model under the mean-field approximation. Employing coupling constants derived from QCD sum rules, we explore the particle fraction in beta equilibrium and establish the mass-radius relationship for neutron stars with hyperonic matter. Additionally, we compute the stellar Love number (K2) and the tidal deformability parameter (Λ), providing valuable insights into the dynamical properties of these celestial objects.",
-  "keywords": ["QCD sum rules", "neutron stars", "hyperons", "relativistic model", "mean-field approximation", "particle fraction", "mass-radius relationship", "Love number", "tidal deformability"],
+  "authors": ["F. Moradi Jangala", "H. R. Moshfegh", "K. Azizi"],
+  "affiliations": [
+    "Department of Physics, University of Tehran, North Karegar Avenue, Tehran 14395-547, Iran",
+    "Centro Brasileiro de Pesquisas Fısicas, Rua Dr. Xavier Sigaud, 150, URCA, Rio de Janeiro CEP 22290-180, RJ, Brazil",
+    "Department of Physics, Do˘gu¸s University, Dudullu-Umraniye, 34775 Istanbul, T¨urkiye"
+  ],
+  "abstract": "We present a detailed investigation on the structure of neutron stars, incorporating the presence of hyperons within a relativistic model under the mean-field approximation. Employing coupling constants derived from QCD sum rules, we explore the particle fraction in beta equilibrium and establish the mass-radius relationship for neutron stars with hyperonic matter. Additionally, we compute the stellar Love number (K2) and the tidal deformability parameter (Λ), providing valuable insights into the dynamical properties of these celestial objects. Through comparison with theoretical predictions and observational data, our results exhibit good agreement, affirming the validity of our approach. These findings contribute significantly to refining the understanding of neutron star physics, particularly in environments containing hyperons, and offer essential constraints on the equation of state governing such extreme astrophysical conditions.",
+  "keywords": ["neutron stars", "hyperons", "QCD sum rules", "equation of state", "tidal deformability", "Love number", "beta equilibrium", "mass-radius relationship"],
   "year": 2025,
   "venue": null,
   "doi": null
